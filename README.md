@@ -190,8 +190,6 @@ SQL_Final_Project/
 
 ---
 
-## ✍️ Author
-
 <div align="center">
 
 ![Author](https://img.shields.io/badge/Author-Rensee%20Gajipara-blue?style=for-the-badge&logo=person&logoColor=white)
