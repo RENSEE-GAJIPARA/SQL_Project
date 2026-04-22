@@ -194,8 +194,6 @@ SQL_Final_Project/
 
 <div align="center">
 
-### RENSEE GAJIPARA
-
 ![Author](https://img.shields.io/badge/Author-Rensee%20Gajipara-blue?style=for-the-badge&logo=person&logoColor=white)
 
 *"The journey of a thousand queries begins with a single CREATE TABLE."*
@@ -205,6 +203,5 @@ SQL_Final_Project/
 
 ---
 
-*© 2026 Rensee Gajipara — SQL Final Project*
 
 </div>
